@@ -1,0 +1,35 @@
+cat << 'EOF' > .gitignore
+# ========================
+# Python
+# ========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+
+# Ambiente virtual
+venv/
+env/
+.venv/
+
+# ========================
+# Build / PyInstaller
+# ========================
+build/
+dist/
+*.spec
+
+
+# ========================
+# Sistema (Windows)
+# ========================
+Thumbs.db
+desktop.ini
+
+
+# ========================
+# IDEs
+# ========================
+.vscode/
+.idea/
